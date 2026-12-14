@@ -1,0 +1,713 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<script>
+    (function () {
+        try {
+            var saved = localStorage.getItem("theme");
+            if (saved === "light" || saved === "dark") {
+                document.documentElement.setAttribute("data-theme", saved);
+            }
+        } catch (e) { }
+    })();
+</script>
+
+
+<!-- ==============================
+     HERO SECTION
+============================== -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="welcome">WELCOME TO MY PORTFOLIO</span>
+
+        <h1>
+            Muhammad<br />
+            <span>Saqib Ali</span>
+        </h1>
+
+        <h2>.NET Developer | ASP.NET Core Developer</h2>
+
+        <p>
+            I'm an aspiring software engineer passionate about
+            building web applications and backend solutions.
+            I work with C#, ASP.NET Core, MVC, Web API and SQL Server.
+            I enjoy learning new technologies and solving programming problems.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#get-in-touch" class="btn primary">
+                Contact Me
+            </a>
+
+            <a href="/files/cv.pdf"
+               class="btn secondary"
+               target="_blank"
+               rel="noopener noreferrer">
+                View My CV
+            </a>
+
+        </div>
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="hero-image">
+            <img src="~/images/profile.jpg"
+                 alt="Muhammad Saqib Ali - .NET Developer"
+                 asp-append-version="true" />
+        </div>
+
+        <div class="hero-image-caption">
+            <span class="online-dot"></span>            
+            Available for hire
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==============================
+     ABOUT SECTION
+============================== -->
+<section class="section" id="about">
+    <span class="section-label"></span>
+
+    <h2>About <span>Me</span></h2>
+
+    <div class="about-container">
+        <div class="about-content">
+            <h3>I'm Muhammad Saqib Ali</h3>
+            <h4>Aspiring .NET Software Engineer</h4>
+
+            <p>
+                I'm a passionate software developer focused on
+                building modern web applications and backend solutions.
+                I work with C#, ASP.NET Core, MVC Architecture,
+                Web API and SQL Server.
+                I enjoy solving programming problems, learning
+                new technologies and improving my development skills.
+            </p>
+
+            <p>
+                My goal is to become a skilled .NET Developer
+                and contribute to real-world software projects.
+            </p>
+        </div>
+
+        <!-- ABOUT HIGHLIGHTS -->
+        <div class="about-highlights">
+            <button type="button" class="highlight-card about-tech-card" data-skill="build">
+                <h3>02</h3>
+                <p>Projects Built</p>
+            </button>
+
+            <button type="button" class="highlight-card about-tech-card" data-skill="problem">
+                <h3>01</h3>
+                <p>Problem Solver</p>
+            </button>
+
+            <button type="button" class="highlight-card about-tech-card" data-skill="learning">
+                <h3>∞</h3>
+                <p>Always Learning</p>
+            </button>
+
+            <button type="button" class="highlight-card about-tech-card" data-skill="goal">
+                <h3>GOAL</h3>
+                <p>Driven Developer</p>
+            </button>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==============================
+     EDUCATION SECTION
+============================== -->
+<section class="section" id="education">
+
+    <span class="section-label">MY QUALIFICATION</span>
+
+    <h2>Education &amp; <span>Learning</span></h2>
+
+    <div class="education-container">
+
+        <!-- ACCP -->
+        <div class="education-card">
+            <span class="education-year">2022 - 2025</span>
+
+            <h3>Advanced Diploma in Computer Programming (ACCP)</h3>
+
+            <p>
+                Aptech Computer Education
+            </p>
+
+            <p>
+                Successfully completed a 3-year professional
+                programming course.
+            </p>
+
+            <span class="education-status">Completed | Certificate Received</span>
+        </div>
+
+        <!-- B.Com -->
+        <div class="education-card">
+            <span class="education-year">Currently</span>
+
+            <h3>Bachelor of Commerce (B.Com)</h3>
+
+            <p>
+                University of Karachi
+            </p>
+
+            <span class="education-status">In Progress</span>
+        </div>
+
+        <!-- Game Development -->
+        <div class="education-card">
+            <span class="education-year">2021</span>
+
+            <h3>Game Development Course</h3>
+
+            <p>
+                Sir Syed University of Engineering and Technology
+            </p>
+
+            <span class="education-status">Completed</span>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ==============================
+     EXPERIENCE SECTION
+============================== -->
+<section class="section" id="experience">
+    <span class="section-label">MY JOURNEY</span>
+
+    <h2>Internship <span>Experience</span></h2>
+
+    <div class="experience-card">
+        <span class="experience-date">June 2026 - Present</span>
+        <h3>Middleware Developer Intern</h3>
+        <h4>CBT</h4>
+        <p>
+            Working as a Middleware Developer Intern,
+            gaining practical experience in middleware
+            development and backend application workflows.
+        </p>
+    </div>
+</section>
+
+
+<!-- ==============================
+     PROJECTS SECTION
+============================== -->
+<section class="section" id="projects">
+
+    <span class="section-label">MY WORK</span>
+
+    <h2>Personal <span>Projects</span></h2>
+
+    <div class="projects-container">
+
+        <!-- PROJECT 01 -->
+        <div class="project-card">
+
+            <span class="project-number">PROJECT 01</span>
+
+            <h3>Todo Application</h3>
+
+            <p>
+                Developed an ASP.NET Core MVC task management application
+                with user registration, login and user-specific task
+                management. Implemented CRUD operations, task search,
+                pagination, activity logging and centralized exception handling.
+            </p>
+
+            <div class="project-tech">
+                <span>C#</span>
+                <span>ASP.NET Core MVC</span>
+                <span>Entity Framework Core</span>
+                <span>SQL Server</span>
+                <span>JavaScript</span>
+            </div>
+
+        </div>
+
+        <!-- PROJECT 02 -->
+        <div class="project-card">
+
+            <span class="project-number">PROJECT 02</span>
+
+            <h3>Basic Authentication Web API</h3>
+
+            <p>
+                Developed a secured ASP.NET Core Web API using Basic
+                Authentication and role-based Authorization. Implemented
+                custom authentication handling, Admin and User roles,
+                authorization policies, request middleware and protected
+                API endpoints.
+            </p>
+
+            <div class="project-tech">
+                <span>C#</span>
+                <span>ASP.NET Core Web API</span>
+                <span>Basic Authentication</span>
+                <span>Authorization</span>
+                <span>Middleware</span>
+                <span>Postman</span>
+            </div>
+
+        </div>
+
+    </div> <!-- projects-container band -->
+</section> <!-- projects section band -->
+<!-- ==============================
+     SKILLS SECTION
+============================== -->
+<section class="section" id="skills">
+
+    <div class="skills-head">
+        <span class="section-label">WHAT I KNOW</span>
+
+        <h2>Technical <span>Skills</span></h2>
+
+        <p class="section-description">
+            Practical experience across the .NET stack with a focus on
+            secure, well-structured web applications and backend APIs.
+        </p>
+    </div>
+
+    <div class="skills-container">
+
+        <div class="skill-category">
+            <div class="skill-category-head">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-tags">
+                <button type="button" class="skill-chip" data-skill="csharp">C#</button>
+                <button type="button" class="skill-chip" data-skill="sqllang">SQL</button>
+                <button type="button" class="skill-chip" data-skill="javascript">JavaScript</button>
+            </div>
+        </div>
+        <div class="skill-category">
+            <div class="skill-category-head">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"></rect><rect x="2" y="14" width="20" height="8" rx="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                <h3>Backend Development</h3>
+            </div>
+            <div class="skill-tags">
+                <button type="button" class="skill-chip" data-skill="aspnet">ASP.NET Core</button>
+                <button type="button" class="skill-chip" data-skill="mvc">MVC Architecture</button>
+                <button type="button" class="skill-chip" data-skill="api">Web API</button>
+                <button type="button" class="skill-chip" data-skill="middleware">Middleware</button>
+            </div>
+        </div>
+        <div class="skill-category">
+            <div class="skill-category-head">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14a9 3 0 0 0 18 0V5"></path><path d="M3 12a9 3 0 0 0 18 0"></path></svg>
+                <h3>Database &amp; ORM</h3>
+            </div>
+            <div class="skill-tags">
+                <button type="button" class="skill-chip" data-skill="sql">SQL Server</button>
+                <button type="button" class="skill-chip" data-skill="efcore">Entity Framework Core</button>
+            </div>
+        </div>
+        <div class="skill-category">
+            <div class="skill-category-head">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                <h3>Frontend</h3>
+            </div>
+            <div class="skill-tags">
+                <button type="button" class="skill-chip" data-skill="htmlcss">HTML &amp; CSS</button>
+                <button type="button" class="skill-chip" data-skill="razor">Razor Views</button>
+                <button type="button" class="skill-chip" data-skill="responsive">Responsive Design</button>
+            </div>
+        </div>
+        <div class="skill-category">
+            <div class="skill-category-head">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <h3>Security</h3>
+            </div>
+            <div class="skill-tags">
+                <button type="button" class="skill-chip" data-skill="basicauth">Basic Authentication</button>
+                <button type="button" class="skill-chip" data-skill="rolebased">Role-based Authorization</button>
+                <button type="button" class="skill-chip" data-skill="authpolicies">Authorization Policies</button>
+            </div>
+        </div>
+        <div class="skill-category">
+            <div class="skill-category-head">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                <h3>Tools</h3>
+            </div>
+            <div class="skill-tags">
+                <button type="button" class="skill-chip" data-skill="postman">Postman</button>
+                <button type="button" class="skill-chip" data-skill="git">Git</button>
+                <button type="button" class="skill-chip" data-skill="github">GitHub</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==============================
+     SKILL DETAILS POPUP
+============================== -->
+<div class="skill-modal" id="skillModal" hidden>
+    <div class="skill-modal-content">
+        <button type="button"
+                class="skill-close"
+                id="closeSkillModal"
+                aria-label="Close popup">
+            &times;
+        </button>
+
+        <span class="section-label">SKILL DETAILS</span>
+        <h2 id="skillTitle">Skill Name</h2>
+        <p id="skillDescription"></p>
+
+        <h3>How I Use It</h3>
+        <p id="skillUsage"></p>
+    </div>
+</div>
+
+
+<!-- ==============================
+     CONTACT SECTION
+============================== -->
+<section id="get-in-touch" class="contact-section">
+    <h2>Let's Work <span>Together</span></h2>
+
+    <p class="contact-intro">
+        Ready to bring your next project to life? Let's discuss how my
+        skills in ASP.NET Core and backend development can help achieve your goals.
+    </p>
+
+    <div class="contact-layout">
+
+        <!-- LEFT: INFO CARDS -->
+        <div class="contact-info">
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+                </div>
+                <div>
+                    <h3>Email</h3>
+                    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=muhammadsaqiba296@gmail.com"
+                       target="_blank" rel="noopener noreferrer">muhammadsaqiba296@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </div>
+                <div>
+                    <h3>LinkedIn</h3>
+                    <a href="https://www.linkedin.com/in/muhammad-saqib-ali-5428b5430"
+                       target="_blank" rel="noopener noreferrer">Connect with me on LinkedIn</a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                    <h3>Availability</h3>
+                    <p>Open to full-time .NET roles</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT: MESSAGE FORM -->
+        <div class="contact-form-box">
+            <h3>Send a Message</h3>
+
+            <form id="contactForm" novalidate>
+                <div class="form-row">
+                    <input type="text" id="cfName" placeholder="Your Name" required />
+                    <input type="email" id="cfEmail" placeholder="Your Email" required />
+                </div>
+
+                <input type="text" id="cfSubject" placeholder="Subject" required />
+
+                <textarea id="cfMessage" placeholder="Your Message" rows="5" required></textarea>
+
+                <button type="submit" class="send-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"></path><path d="M22 2 11 13"></path></svg>
+                    Send Message
+                </button>
+
+                <p class="form-note" id="formNote" hidden></p>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<!-- ==============================
+     FOOTER
+============================== -->
+<footer class="main-footer" id="contact">
+    <h3 class="footer-name">Muhammad Saqib Ali</h3>
+    <p class="footer-role">.NET Developer | ASP.NET Core Developer</p>
+    <p class="footer-copy">© 2026 Muhammad Saqib Ali. All rights reserved.</p>
+</footer>
+
+
+<!-- BACK TO TOP -->
+<a href="#home" class="back-to-top" aria-label="Back to top">↑</a>
+
+
+<!-- ==============================
+     SKILLS JAVASCRIPT
+============================== -->
+<script>
+    (function () {
+        const skillDetails = new Map([
+            ["build", {
+                title: "Projects Built",
+                description: "I have worked on two personal development projects.",
+                usage: "My projects include a Todo Application built with ASP.NET Core MVC and a Basic Authentication Web API."
+            }],
+            ["problem", {
+                title: "Problem Solver",
+                description: "I enjoy understanding programming challenges and finding practical solutions.",
+                usage: "I practice debugging, fixing errors and improving application functionality while developing projects."
+            }],
+            ["learning", {
+                title: "Always Learning",
+                description: "Technology keeps evolving, so continuous learning is important.",
+                usage: "I explore new development concepts, practice coding and improve my knowledge of backend development."
+            }],
+            ["goal", {
+                title: "Driven Developer",
+                description: "My goal is to grow as a professional software developer.",
+                usage: "I want to build reliable applications, improve my development skills and contribute to real-world software projects."
+            }],
+            ["csharp", {
+                title: "C#",
+                description: "C# is a programming language used to build applications and backend systems.",
+                usage: "I use C# to write application logic and implement CRUD operations in my Todo Application."
+            }],
+            ["aspnet", {
+                title: "ASP.NET Core",
+                description: "ASP.NET Core is a framework used to develop web applications and APIs.",
+                usage: "I use ASP.NET Core to build MVC applications and backend services."
+            }],
+            ["mvc", {
+                title: "MVC Architecture",
+                description: "MVC stands for Model, View, and Controller. It separates application responsibilities.",
+                usage: "I use MVC architecture to organize my Todo Application into Models, Views, and Controllers."
+            }],
+            ["sql", {
+                title: "SQL Server",
+                description: "SQL Server is a relational database management system.",
+                usage: "I use SQL Server to store and manage user accounts and task records."
+            }],
+            ["efcore", {
+                title: "Entity Framework Core",
+                description: "EF Core is an ORM that allows developers to work with databases using C#.",
+                usage: "I use EF Core to perform database operations in my ASP.NET Core projects."
+            }],
+            ["api", {
+                title: "Web API",
+                description: "Web API allows applications to communicate through HTTP requests.",
+                usage: "I use Web API to create endpoints and implement authentication."
+            }],
+            ["htmlcss", {
+                title: "HTML & CSS",
+                description: "HTML provides webpage structure, while CSS controls its design and layout.",
+                usage: "I use HTML and CSS to build and style responsive portfolio pages."
+            }],
+            ["javascript", {
+                title: "JavaScript",
+                description: "JavaScript adds interactive functionality to web pages.",
+                usage: "I use JavaScript for client-side interactions and dynamic webpage behavior."
+            }],
+            ["sqllang", {
+                title: "SQL",
+                description: "SQL is the language used to create, read, update and delete data in relational databases.",
+                usage: "I write SQL queries and work with SQL Server to store users and tasks, and to filter, search and paginate records in my projects."
+            }],
+            ["middleware", {
+                title: "Middleware",
+                description: "Middleware is code in the ASP.NET Core request pipeline that runs before and after each request.",
+                usage: "I use middleware for request handling, centralized exception handling and activity logging in my projects."
+            }],
+            ["razor", {
+                title: "Razor Views",
+                description: "Razor is the view engine of ASP.NET Core MVC that mixes C# with HTML to build dynamic pages.",
+                usage: "I use Razor views (.cshtml) to build the pages of my MVC projects, including this portfolio."
+            }],
+            ["responsive", {
+                title: "Responsive Design",
+                description: "Responsive design makes a website adapt to different screen sizes such as mobile, tablet and desktop.",
+                usage: "I use CSS Grid, Flexbox and media queries so my pages look good on every device, as in this portfolio."
+            }],
+            ["basicauth", {
+                title: "Basic Authentication",
+                description: "Basic Authentication is a simple HTTP scheme where the client sends credentials with each request.",
+                usage: "I built a custom authentication handler in ASP.NET Core Web API to verify credentials and protect API endpoints."
+            }],
+            ["rolebased", {
+                title: "Role-based Authorization",
+                description: "Role-based authorization controls what a user can access depending on their assigned role.",
+                usage: "In my Web API project I implemented Admin and User roles to restrict access to protected endpoints."
+            }],
+            ["authpolicies", {
+                title: "Authorization Policies",
+                description: "Authorization policies define reusable access rules that can be applied to controllers and endpoints.",
+                usage: "I created authorization policies in ASP.NET Core to decide which authenticated users are allowed to call specific API endpoints."
+            }],
+            ["postman", {
+                title: "Postman",
+                description: "Postman is a tool for building, sending and testing HTTP requests to APIs.",
+                usage: "I use Postman to test my Web API endpoints, including requests that need Basic Authentication."
+            }],
+            ["git", {
+                title: "Git",
+                description: "Git is a version control system that tracks changes in source code.",
+                usage: "I use Git to track changes in my projects and keep a history of my work."
+            }],
+            ["github", {
+                title: "GitHub",
+                description: "GitHub is a platform for hosting Git repositories and sharing code.",
+                usage: "I use GitHub to store my projects online and showcase my work."
+            }]
+        ]);
+
+        const skillModal = document.getElementById("skillModal");
+        const skillTitle = document.getElementById("skillTitle");
+        const skillDescription = document.getElementById("skillDescription");
+        const skillUsage = document.getElementById("skillUsage");
+        const closeSkillModal = document.getElementById("closeSkillModal");
+
+        if (
+            skillModal instanceof HTMLElement &&
+            skillTitle instanceof HTMLElement &&
+            skillDescription instanceof HTMLElement &&
+            skillUsage instanceof HTMLElement &&
+            closeSkillModal instanceof HTMLElement
+        ) {
+            document.querySelectorAll(".skill-chip[data-skill], .about-tech-card").forEach((element) => {
+                if (!(element instanceof HTMLButtonElement)) return;
+
+                element.addEventListener("click", () => {
+                    const selectedSkill = element.dataset.skill;
+                    if (!selectedSkill) return;
+
+                    const details = skillDetails.get(selectedSkill);
+                    if (!details) return;
+
+                    skillTitle.textContent = details.title;
+                    skillDescription.textContent = details.description;
+                    skillUsage.textContent = details.usage;
+                    skillModal.hidden = false;
+                });
+            });
+
+            closeSkillModal.addEventListener("click", () => {
+                skillModal.hidden = true;
+            });
+
+            skillModal.addEventListener("click", (event) => {
+                if (event.target === skillModal) {
+                    skillModal.hidden = true;
+                }
+            });
+
+            document.addEventListener("keydown", (event) => {
+                if (event.key === "Escape") {
+                    skillModal.hidden = true;
+                }
+            });
+        }
+    })();
+</script>
+
+<script>
+    (function () {
+        const form = document.getElementById("contactForm");
+        const note = document.getElementById("formNote");
+        if (!(form instanceof HTMLFormElement) || !(note instanceof HTMLElement)) return;
+
+        function val(id = "") {
+            const el = document.getElementById(id);
+            return (el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement)
+                ? el.value.trim() : "";
+        }
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = val("cfName");
+            const email = val("cfEmail");
+            const subject = val("cfSubject");
+            const message = val("cfMessage");
+
+            if (!name || !email || !subject || !message) {
+                note.textContent = "Please fill in all fields.";
+                note.hidden = false;
+                return;
+            }
+
+            const body = message + "\n\n- " + name + " (" + email + ")";
+            const url = "https://mail.google.com/mail/?view=cm&fs=1&to=muhammadsaqiba296@gmail.com"
+                + "&su=" + encodeURIComponent(subject)
+                + "&body=" + encodeURIComponent(body);
+
+            window.open(url, "_blank", "noopener");
+            note.textContent = "Gmail opened with your message. Press Send there to deliver it.";
+            note.hidden = false;
+            form.reset();
+        });
+    })();
+</script>
+
+<script>
+    (function () {
+        const root = document.documentElement;
+        const isLight = () => root.getAttribute("data-theme") === "light";
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.id = "themeToggle";
+        btn.className = "theme-toggle";
+        btn.innerHTML =
+            '<svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>' +
+            '<svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+
+        function sync() {
+            const label = isLight() ? "Switch to dark theme" : "Switch to light theme";
+            btn.setAttribute("aria-label", label);
+            btn.title = label;
+        }
+
+        btn.addEventListener("click", function () {
+            const next = isLight() ? "dark" : "light";
+            root.setAttribute("data-theme", next);
+            try { localStorage.setItem("theme", next); } catch (e) { }
+            sync();
+        });
+
+        const host = document.querySelector(".nav-links") || document.querySelector(".navbar");
+        if (host) {
+            host.appendChild(btn);
+        } else {
+            btn.classList.add("floating");
+            document.body.appendChild(btn);
+        }
+        sync();
+    })();
+</script>
